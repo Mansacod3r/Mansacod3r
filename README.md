@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 Im Abraham
 - 🌱 I’m currently learning full stack development at freecodecamp and Havard web development course.
 - 👯 I’m looking to collaborate on projects that would give real time world experience.
 - 🤔 I’m looking for help with javascript. I find it a little bit hard.
