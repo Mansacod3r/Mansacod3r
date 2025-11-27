@@ -3,7 +3,7 @@
 - 👯 I’m looking to collaborate on projects that would give real time world experience.
 - 🤔 I’m looking for help with javascript. I find it a little bit hard.
 - 💬 Ask me about any coding challenge you would want me t accomplish.
-- 📫 How to reach me: Call 0704631558
+- 📫 How to reach me: Call +254704631558
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I once tried to teach my cat to code (it didn't go well)
 -->
